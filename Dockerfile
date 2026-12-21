@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 #
 # Two image targets:
 #
@@ -28,7 +28,7 @@ LABEL org.opencontainers.image.title="keg" \
 ENTRYPOINT ["/keg"]
 CMD ["--help"]
 
-FROM debian:trixie-slim AS runtime
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS runtime
 ARG TARGETARCH
 ARG VERSION=dev
 
